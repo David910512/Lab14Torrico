@@ -1,0 +1,6 @@
+@Lab14Torrico_HostAddress = http://localhost:5142
+
+GET {{Lab14Torrico_HostAddress}}/swagger/v1/swagger.json
+Accept: application/json
+
+###
